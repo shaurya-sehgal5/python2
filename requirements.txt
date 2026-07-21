@@ -1,16 +1,2 @@
-from fastapi import FastAPI
-
-app = FastAPI()
-
-@app.get("/")
-def root():
-    return {
-        "message": "Hello from VeloCore!",
-        "framework": "FastAPI"
-    }
-
-@app.get("/health")
-def health():
-    return {
-        "status": "healthy"
-    }
+fastapi==0.116.1
+uvicorn==0.35.0
